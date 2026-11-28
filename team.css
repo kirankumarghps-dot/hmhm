@@ -1,0 +1,78 @@
+/* Meet Our Team — Growth Hire Partners */
+.ghp-nav-actions{display:flex;gap:10px;align-items:center}
+.ghp-team-banner{padding:68px 0 62px}
+.ghp-team-kicker{display:inline-flex;align-items:center;gap:10px;color:#b9ffdf;font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;margin-bottom:13px}
+.ghp-team-kicker::before{content:"";width:25px;height:2px;border-radius:4px;background:#20c982}
+.ghp-team-banner h1{margin:0;color:#fff;font-family:Sora,Inter,sans-serif;font-size:clamp(36px,5vw,54px);font-weight:800;letter-spacing:-.045em;line-height:1.12}
+.ghp-team-banner p{display:flex;align-items:center;gap:10px}
+.ghp-team-section{position:relative;isolation:isolate;overflow:hidden;padding:clamp(54px,7vw,92px) 0;background:radial-gradient(ellipse at 10% 14%,rgba(40,86,232,.09),transparent 31rem),radial-gradient(ellipse at 92% 86%,rgba(32,201,130,.10),transparent 30rem),linear-gradient(135deg,#f8faff 0%,#f1f6fc 54%,#f8fbfd 100%)}
+.ghp-team-section::before{content:"";position:absolute;z-index:-1;width:440px;height:440px;right:-210px;top:2%;border:1px solid rgba(40,86,232,.10);border-radius:50%;box-shadow:0 0 0 35px rgba(40,86,232,.025),0 0 0 72px rgba(32,201,130,.025);pointer-events:none}
+.ghp-team-profile{display:grid;grid-template-columns:minmax(300px,.88fr) minmax(0,1.12fr);align-items:stretch;max-width:1010px;margin:0 auto;background:rgba(255,255,255,.92);border:1px solid rgba(40,86,232,.10);border-radius:30px;overflow:hidden;box-shadow:0 25px 70px rgba(16,38,84,.11);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.ghp-team-portrait{position:relative;isolation:isolate;min-height:590px;overflow:hidden;background:linear-gradient(145deg,#dce8ff 0%,#e8f8f1 100%)}
+.ghp-team-portrait::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(180deg,rgba(16,38,84,0) 55%,rgba(16,38,84,.52) 100%);pointer-events:none}
+.ghp-team-portrait img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:center 23%;transition:transform .9s cubic-bezier(.2,.8,.2,1);}
+.ghp-team-profile:hover .ghp-team-portrait img{transform:scale(1.035)}
+.ghp-portrait-orbit{position:absolute;z-index:2;border:1px solid rgba(255,255,255,.55);border-radius:50%;pointer-events:none}
+.ghp-portrait-orbit-one{width:330px;height:330px;right:-155px;top:56px}
+.ghp-portrait-orbit-two{width:410px;height:410px;right:-194px;top:16px;border-color:rgba(32,201,130,.45)}
+.ghp-portrait-caption{position:absolute;z-index:3;left:30px;right:30px;bottom:28px;display:flex;align-items:center;gap:10px;color:#fff;font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;text-shadow:0 2px 10px rgba(0,0,0,.22)}
+.ghp-caption-dot{width:8px;height:8px;border-radius:50%;background:#43e0a0;box-shadow:0 0 0 5px rgba(67,224,160,.2)}
+.ghp-team-copy{position:relative;display:flex;flex-direction:column;justify-content:center;padding:clamp(36px,5vw,66px)}
+.ghp-team-copy .eyebrow{font-size:11px;font-weight:800;letter-spacing:.19em;color:#19ad78;margin-bottom:21px}
+.ghp-profile-index{display:flex;align-items:center;gap:12px;color:#8b98ad;font-size:10px;letter-spacing:.18em;font-weight:800;margin-bottom:10px}
+.ghp-profile-index span{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:10px;background:#edf2ff;color:#2856e8;font-size:11px;letter-spacing:0}
+.ghp-team-copy h2{color:#14264b;font-family:Sora,Inter,sans-serif;font-size:clamp(38px,4.5vw,58px);font-weight:800;line-height:1.08;letter-spacing:-.055em;margin:0 0 16px}
+.ghp-team-role{display:flex;flex-wrap:wrap;align-items:center;gap:9px;color:#2856e8;font-weight:700;font-size:14px}
+.ghp-team-role i{width:5px;height:5px;background:#20c982;border-radius:50%;margin:0 2px}
+.ghp-role-mark{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:8px;background:#e8f8f1;color:#17a96f;font-size:14px}
+.ghp-team-divider{width:66px;height:3px;border-radius:4px;background:linear-gradient(90deg,#2856e8,#20c982);margin:27px 0 24px}
+.ghp-team-copy p{color:#66758e;font-size:15px;line-height:1.9;margin:0 0 16px}
+.ghp-team-signoff{display:flex;align-items:center;gap:11px;margin-top:18px;color:#14264b;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.ghp-signoff-line{width:27px;height:2px;background:#20c982;border-radius:4px}
+@media(max-width:900px){.ghp-team-profile{grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr)}.ghp-team-portrait{min-height:540px}.ghp-team-copy{padding:34px}}
+@media(max-width:680px){.ghp-team-banner{padding:54px 0 48px}.ghp-team-section{padding:38px 0 58px}.ghp-team-profile{grid-template-columns:1fr;border-radius:24px;max-width:490px}.ghp-team-portrait{min-height:0;aspect-ratio:4/4.25}.ghp-team-portrait img{object-position:center 22%}.ghp-team-copy{padding:30px 25px 34px}.ghp-team-copy h2{font-size:42px}.ghp-team-copy p{font-size:14px;line-height:1.8}.ghp-portrait-caption{left:23px;bottom:22px}}
+@media(prefers-reduced-motion:reduce){.ghp-team-portrait img{transition:none}.ghp-team-profile:hover .ghp-team-portrait img{transform:none}}
+
+
+/* Multiple team profiles */
+.ghp-team-profile + .ghp-team-profile{margin-top:34px}
+.ghp-team-profile-reverse .ghp-team-portrait{order:2}
+.ghp-team-profile-reverse .ghp-team-copy{order:1}
+@media(max-width:680px){
+  .ghp-team-profile + .ghp-team-profile{margin-top:24px}
+  .ghp-team-profile-reverse .ghp-team-portrait,.ghp-team-profile-reverse .ghp-team-copy{order:initial}
+}
+
+
+/* Suryanshu profile — clean bio-only presentation */
+.ghp-team-copy-bio-only {
+    justify-content: center;
+}
+.ghp-team-copy-bio-only h2 {
+    margin-bottom: 22px;
+}
+.ghp-team-copy-bio-only p {
+    margin: 0;
+    max-width: 660px;
+    line-height: 1.85;
+}
+@media (max-width: 760px) {
+    .ghp-team-copy-bio-only h2 {
+        margin-bottom: 16px;
+    }
+    .ghp-team-copy-bio-only p {
+        line-height: 1.75;
+    }
+}
+
+
+/* Keep decorative orbit rings off all team portraits so no lines cross faces. */
+.ghp-team-portrait .ghp-portrait-orbit {
+    display: none !important;
+}
+
+
+/* Remove the Growth Hire Partners badge overlay from every team photograph. */
+.ghp-team-portrait .ghp-portrait-caption {
+    display: none !important;
+}
